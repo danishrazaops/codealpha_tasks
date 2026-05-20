@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cloud Bus Pass System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Cloud Bus Pass System</h1>
+
+    <input type="text" id="name" placeholder="Name">
+    <input type="email" id="email" placeholder="Email">
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="register()">Register</button>
+    <button onclick="login()">Login</button>
+
+    <hr>
+
+    <h2>Create Pass</h2>
+
+    <input type="text" id="route" placeholder="Route">
+    <input type="text" id="passType" placeholder="Pass Type">
+    <input type="number" id="price" placeholder="Price">
+
+    <button onclick="createPass()">Create Pass</button>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

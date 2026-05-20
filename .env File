@@ -1,0 +1,3 @@
+MONGO_URI=mongodb+srv://dr006788_db_user:O6kLQqHFuXV2Pb3J@cluster0.ak5a5gp.mongodb.net/?appName=Cluster0
+JWT_SECRET=cloudbussecret
+PORT=5000
